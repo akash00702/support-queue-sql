@@ -1,0 +1,6 @@
+id,title,created_at,due_at,assignee,closed_at
+T-01,Sample import,2026-12-26T08:00:00Z,2026-12-26T10:00:00Z,,
+T-02,Sample export,2026-12-26T06:00:00Z,2026-12-26T12:00:00Z,Team A,
+T-03,Sample chart,2026-12-26T04:00:00Z,2026-12-26T09:00:00Z,Team B,2026-12-26T08:00:00Z
+T-04,Sample filter,2026-12-26T09:00:00Z,,,
+T-05,Sample layout,2026-12-26T13:00:00Z,,,
